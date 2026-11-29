@@ -168,4 +168,4 @@ La asignación contigua tiene un menor costo de acceso, pero presenta problemas 
 
 ## Video de demostración
 
-Enlace pendiente.
+https://youtu.be/6eoRjapHDFE?si=P_QGIaYGT7g6ucEj
