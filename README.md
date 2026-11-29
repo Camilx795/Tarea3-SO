@@ -1,6 +1,6 @@
 # Tarea 3 - Sistemas Operativos
 
-Universidad Diego Portales
+Universidad Diego Portales 
 
 ## Integrantes
 
